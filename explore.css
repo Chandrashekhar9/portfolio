@@ -1,0 +1,112 @@
+/* Extra interactions. Loaded after styles.css. */
+
+/* Pipeline walkthrough */
+.pipeline li {
+    cursor: pointer;
+}
+
+/* Once someone takes control, the idle highlight stops */
+.pipeline.manual li {
+    animation: none;
+}
+
+.pipeline li.done {
+    border-color: var(--accent-border);
+}
+
+.pipeline li.current {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    transform: translateY(-3px);
+    transition: transform 0.2s;
+}
+
+.run-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* A <button> has a grey browser default that .btn-outline does not clear */
+.run-row .btn {
+    background: none;
+}
+
+.run-row .btn:hover {
+    background: var(--accent-soft);
+}
+
+.run-row .btn:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+.run-row p {
+    font: 400 0.82rem var(--font-mono);
+    color: var(--muted);
+    white-space: pre-wrap;
+}
+
+#pipelineCaption {
+    flex: 1 1 18rem;
+    color: var(--text);
+}
+
+.run-note {
+    font-size: 0.75rem;
+    color: var(--muted);
+}
+
+/* Project filters */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.filters button {
+    padding: 0.4rem 0.9rem;
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--muted);
+    font: 400 0.8rem var(--font-mono);
+    cursor: pointer;
+}
+
+.filters button[aria-pressed='true'] {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* .project is a flex box, which would otherwise override the hidden attribute */
+.project[hidden] {
+    display: none;
+}
+
+.projects-grid.filtered .project:last-child {
+    grid-column: auto;
+}
+
+/* Cursor spotlight */
+@media (hover: hover) {
+    .card:hover {
+        background-image: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), var(--accent-soft), transparent 70%);
+    }
+}
+
+/* Reading progress */
+.navbar::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(var(--progress, 0));
+    transform-origin: left;
+}

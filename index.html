@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandra Shekhar Saw - AI Engineer &amp; Technical Lead</title>
+    <meta name="description" content="AI engineer and technical lead in Raipur, India. RAG chatbots, LLM integration and full-stack products, with 6+ years of experience.">
+    <meta name="theme-color" content="#0a0e16">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0e16'/%3E%3Cpath d='M8 10l7 6-7 6' fill='none' stroke='%235eead4' stroke-width='3'/%3E%3Cpath d='M17 23h8' stroke='%235eead4' stroke-width='3'/%3E%3C/svg%3E">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Apply a saved light theme before the page paints, to avoid a dark flash -->
+    <script>
+        try {
+            if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+        } catch (e) { /* storage blocked: stay dark */ }
+    </script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="explore.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">ace<span>_</span></a>
+        <button type="button" class="theme-toggle" aria-label="Switch to light theme" title="Switch to light theme">
+            <i class="fas fa-sun" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="nav-menu">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="assets/Chandra_Shekhar_Saw_Resume.pdf" download class="btn btn-outline nav-resume-btn">
+                <i class="fas fa-download" aria-hidden="true"></i>
+                Resume
+            </a>
+        </div>
+    </nav>
+
+    <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-grid container">
+            <div class="hero-content">
+                <p class="status"><span class="status-dot"></span>Available for freelance and full-time work</p>
+                <h1>Chandra Shekhar Saw</h1>
+                <p class="role">AI Engineer · Technical Lead</p>
+                <p class="hero-description">
+                    I build RAG and LLM-powered products, and lead the teams that ship them.
+                    6+ years across full-stack, databases and client delivery.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">See my AI work</a>
+                    <a href="#contact" class="btn btn-outline">Get in touch</a>
+                </div>
+                <div class="hero-meta">
+                    <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Raipur, India</span>
+                    <a href="mailto:ace.cs99@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com/in/chandrashekhar09" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Chandrashekhar9" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <!-- Retrieval demo: searches this page's own text, in the browser -->
+            <div class="console">
+                <div class="console-bar">
+                    <span class="console-title">ask_my_portfolio</span>
+                    <span class="console-tag">local retrieval</span>
+                </div>
+                <div class="console-output" id="consoleOutput" role="log" aria-live="polite"></div>
+                <div class="console-chips">
+                    <button type="button">What AI systems have you built?</button>
+                    <button type="button">Have you led a team?</button>
+                    <button type="button">Which databases do you know?</button>
+                    <button type="button">Are you available to hire?</button>
+                </div>
+                <form class="console-input" id="consoleForm">
+                    <label for="consoleQuery" class="visually-hidden">Ask a question about my work</label>
+                    <span aria-hidden="true">&gt;</span>
+                    <input type="text" id="consoleQuery" placeholder="Ask about my work" autocomplete="off" maxlength="120">
+                    <button type="submit" aria-label="Ask"><i class="fas fa-arrow-right"></i></button>
+                </form>
+                <p class="console-note">Keyword search over this page. No LLM is called and nothing is sent anywhere.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-subtitle">01 / about</span>
+                <h2 class="section-title">From client problem to working AI product</h2>
+            </header>
+            <div class="about-text">
+                <p>
+                    At Vectre I own architecture across multiple products and guide a development team. Recent builds
+                    include a RAG chatbot, an EdTech retention platform with AI-assisted engagement and an offline
+                    PDF digital-signing tool.
+                </p>
+                <p>
+                    A background in web and databases, plus time spent gathering requirements from stakeholders, means I
+                    speak both the client's and the developers' language, keeping work aligned, on scope and moving.
+                </p>
+            </div>
+            <div class="key-points">
+                <div class="card">
+                    <i class="fas fa-brain" aria-hidden="true"></i>
+                    <h3>LLM &amp; RAG systems</h3>
+                    <p>Retrieval pipelines, prompt engineering and LLM integration that is not tied to one provider.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-layer-group" aria-hidden="true"></i>
+                    <h3>Full-stack delivery</h3>
+                    <p>Services in Node, Java, Laravel and Python, on MySQL, PostgreSQL and MongoDB.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-users-gear" aria-hidden="true"></i>
+                    <h3>Technical leadership</h3>
+                    <p>Requirements, architecture, mentoring and Agile delivery with government and product clients.</p>
+                </div>
+            </div>
+            <dl class="stats">
+                <div><dt>Years of experience</dt><dd>6+</dd></div>
+                <div><dt>LLM providers integrated</dt><dd>4</dd></div>
+                <div><dt>Projects completed</dt><dd>20+</dd></div>
+                <div><dt>Happy clients</dt><dd>15+</dd></div>
+            </dl>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="alt">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-subtitle">02 / work</span>
+                <h2 class="section-title">Selected projects</h2>
+            </header>
+
+            <div class="filters" role="group" aria-label="Filter projects">
+                <button type="button" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" data-filter="ai" aria-pressed="false">AI</button>
+                <button type="button" data-filter="gov" aria-pressed="false">Government</button>
+                <button type="button" data-filter="product" aria-pressed="false">Products &amp; tools</button>
+            </div>
+
+            <article class="card featured project">
+                <p class="project-meta">Featured · Production RAG system</p>
+                <h3>RAG-Powered Chatbot</h3>
+                <p class="project-desc">
+                    One codebase serving education and support personas, with context-aware retrieval and real-time
+                    SSE streaming across 6,000+ lines of modular services.
+                </p>
+                <ol class="pipeline" aria-label="Request pipeline">
+                    <li><b>Query</b><span>Education or support persona</span></li>
+                    <li><b>Classify</b><span>Tunes top-K and subject or grade filters</span></li>
+                    <li><b>Embed</b><span>text-embedding-3-small</span></li>
+                    <li><b>Retrieve</b><span>Pinecone cosine search over STEM-aware chunks</span></li>
+                    <li><b>Generate</b><span>GPT-4o-mini via LangChain</span></li>
+                    <li><b>Stream</b><span>Server-sent events</span></li>
+                </ol>
+                <div class="run-row">
+                    <button type="button" class="btn btn-outline" id="runPipeline"><i class="fas fa-play" aria-hidden="true"></i> Run a sample question</button>
+                    <p id="pipelineCaption" aria-live="polite">Or tap any step.</p>
+                </div>
+                <p class="run-note">A walkthrough with a made-up question, not a live model call.</p>
+                <ul class="tags">
+                    <li>Node.js</li><li>Express</li><li>LangChain</li><li>OpenAI</li><li>Pinecone</li>
+                    <li>Helmet CSP</li><li>CORS</li><li>Rate limiting</li>
+                </ul>
+            </article>
+
+            <div class="projects-grid">
+                <article class="card project" data-kind="ai product">
+                    <p class="project-meta">AI · K-12 SaaS · Vectre</p>
+                    <h3>Prangan: EdTech Retention Platform</h3>
+                    <ul class="bullets">
+                        <li>Four role-based portals with subscription-gated access</li>
+                        <li>Razorpay billing with HMAC verification and parent-to-student account provisioning</li>
+                        <li>Churn-prediction pipeline and intervention workflow on admin dashboards</li>
+                        <li>AI chatbot streaming a RAG service over SSE, with churn-aware proactive engagement</li>
+                    </ul>
+                    <ul class="tags"><li>Node.js</li><li>Express</li><li>Sequelize</li><li>MySQL</li><li>EJS</li></ul>
+                </article>
+
+                <article class="card project" data-kind="ai product">
+                    <p class="project-meta">AI · Personal project · Self-hosted</p>
+                    <h3>Vitto: Personal Finance App</h3>
+                    <ul class="bullets">
+                        <li>LLM-based transaction parsing behind a swappable provider layer: Anthropic, OpenAI, Gemini, Ollama</li>
+                        <li>Imports bank PDF statements and real-time SMS through a Kotlin companion app</li>
+                        <li>Expense and credit health scoring, lending tracker and EMI reminders</li>
+                    </ul>
+                    <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>Kotlin</li></ul>
+                </article>
+
+                <article class="card project" data-kind="gov">
+                    <p class="project-meta">Government · Data platform</p>
+                    <h3>Atal Monitoring Portal</h3>
+                    <ul class="bullets">
+                        <li>Data-verification system that cut verification time by 50%</li>
+                        <li>Charted reports across 5+ departments and 20+ schemes, with a departmental rating system</li>
+                        <li>Validated geographic mapping; led a team of 2</li>
+                    </ul>
+                    <ul class="tags"><li>Laravel</li><li>JavaScript</li></ul>
+                    <a class="project-link" href="https://amp.cgstate.gov.in" target="_blank" rel="noopener">amp.cgstate.gov.in <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
+
+                <article class="card project" data-kind="gov">
+                    <p class="project-meta">Government · Multi-department</p>
+                    <h3>CM Bus Pass</h3>
+                    <ul class="bullets">
+                        <li>Secure multi-departmental authentication</li>
+                        <li>Dynamic analytics across Transport, Education and Financial panels</li>
+                        <li>APIs for students and conductors that streamline charges and payments</li>
+                    </ul>
+                    <a class="project-link" href="https://cmbuspass.cgstate.gov.in" target="_blank" rel="noopener">cmbuspass.cgstate.gov.in <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
+
+                <article class="card project" data-kind="gov">
+                    <p class="project-meta">Google Play · Chhattisgarh Govt</p>
+                    <h3>Agnusha: Mohla Balika Survey</h3>
+                    <ul class="bullets">
+                        <li>Configurable multi-survey platform with text, numeric, single and multi-select, and nested questions</li>
+                        <li>Automated reporting</li>
+                        <li>Built for the Mohla-Manpur-Ambagarh Chowki district's adolescent-girl welfare survey</li>
+                    </ul>
+                </article>
+
+                <article class="card project" data-kind="product">
+                    <p class="project-meta">Offline desktop app</p>
+                    <h3>DSC PDF Signer</h3>
+                    <ul class="bullets">
+                        <li>Signs PDFs with a hardware DSC USB token</li>
+                        <li>Place the signature anywhere in the document, then sign with the connected device</li>
+                    </ul>
+                    <ul class="tags"><li>Spring Boot</li><li>Python</li></ul>
+                </article>
+
+                <article class="card project" data-kind="product">
+                    <p class="project-meta">Multi-tenant CRM</p>
+                    <h3>Lead Step</h3>
+                    <ul class="bullets">
+                        <li>Gives each business an isolated environment</li>
+                        <li>Custom fields, follow-ups and emails</li>
+                        <li>Secured lead records and history to prevent data mismanagement</li>
+                    </ul>
+                    <a class="project-link" href="https://leadstep.programmics.tech" target="_blank" rel="noopener">leadstep.programmics.tech <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-subtitle">03 / skills</span>
+                <h2 class="section-title">The stack I work with</h2>
+            </header>
+            <div class="skills-grid">
+                <div class="card skill-group primary">
+                    <h3>AI / GenAI</h3>
+                    <ul class="tags">
+                        <li>RAG</li><li>LLM integration</li><li>Prompt engineering</li><li>GenAI</li><li>Pinecone</li>
+                        <li>Anthropic</li><li>OpenAI</li><li>Gemini</li><li>Ollama</li>
+                    </ul>
+                </div>
+                <div class="card skill-group">
+                    <h3>Backend &amp; APIs</h3>
+                    <ul class="tags">
+                        <li>Node.js</li><li>Express</li><li>Java</li><li>Spring Boot</li><li>Laravel</li><li>PHP</li><li>REST APIs</li>
+                    </ul>
+                </div>
+                <div class="card skill-group">
+                    <h3>Databases</h3>
+                    <ul class="tags"><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Sequelize</li></ul>
+                </div>
+                <div class="card skill-group">
+                    <h3>Frontend</h3>
+                    <ul class="tags"><li>JavaScript</li><li>jQuery</li><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
+                </div>
+                <div class="card skill-group">
+                    <h3>Cloud &amp; Tools</h3>
+                    <ul class="tags">
+                        <li>AWS</li><li>Git</li><li>Jira</li><li>Trello</li><li>Slack</li><li>Figma</li><li>Razorpay</li><li>Wireframes</li>
+                    </ul>
+                </div>
+                <div class="card skill-group">
+                    <h3>Coordination</h3>
+                    <ul class="tags">
+                        <li>Requirements gathering</li><li>Client &amp; stakeholder communication</li><li>Team leadership</li>
+                        <li>Delivery coordination</li><li>Agile</li><li>Scrum</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="alt">
+        <div class="container narrow">
+            <header class="section-header">
+                <span class="section-subtitle">04 / experience</span>
+                <h2 class="section-title">Where I have worked</h2>
+            </header>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <p class="timeline-date">Dec 2024 — Present</p>
+                    <h3>Sr. Full-Stack Developer</h3>
+                    <p class="company">Vectre Consultancy Pvt Ltd</p>
+                    <ul class="bullets">
+                        <li>Act as the primary bridge between government clients and the development team: gathering requirements, scoping work and translating them into clear technical tasks and timelines</li>
+                        <li>Own end-to-end architecture across multiple products, from initial design through delivery, while guiding a development team</li>
+                        <li>Built a RAG-powered chatbot (LangChain, OpenAI, Pinecone) with context-aware retrieval and real-time SSE streaming for education and support</li>
+                        <li>Built a digital ad-play system for scheduling and serving content across screens</li>
+                        <li>Developed an offline PDF digital-signing tool using hardware DSC USB tokens for legally valid e-signatures</li>
+                        <li>Delivered a configurable multi-survey platform with automated reporting for a government adolescent-girl welfare program</li>
+                        <li>Built a full-stack EdTech retention platform with four role-based portals, subscription billing and AI-assisted student engagement</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <p class="timeline-date">May 2023 — Sep 2024</p>
+                    <h3>Full Stack Developer</h3>
+                    <p class="company">ABM Knowledgeware Ltd.</p>
+                    <ul class="bullets">
+                        <li>Built and maintained the state dashboard handling large datasets, supporting 20+ government schemes in continuous operation</li>
+                        <li>Partnered with data-analyst teams on an automated verification system, with 10% higher accuracy and faster data processing</li>
+                        <li>Managed and optimized large-scale MySQL databases, increasing application speed through tuning and code optimization</li>
+                        <li>Delivered an automated reporting system plus state and department rating systems, improving efficiency and transparency</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <p class="timeline-date">Apr 2020 — Feb 2023</p>
+                    <h3>Full Stack Developer</h3>
+                    <p class="company">Programmics Technology</p>
+                    <ul class="bullets">
+                        <li>Implemented caching strategies and database optimizations, significantly reducing server load and improving performance</li>
+                        <li>Introduced RESTful API integrations, improving connectivity and data exchange between systems</li>
+                        <li>Built advanced search systems for job searching and the application and interview flow</li>
+                        <li>Boosted database performance and scalability by restructuring and indexing MySQL tables</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <p class="timeline-date">Oct 2019 — Mar 2020</p>
+                    <h3>Associate Web Developer</h3>
+                    <p class="company">Web Addiction</p>
+                    <ul class="bullets">
+                        <li>Developed and maintained 7 client websites using HTML, CSS, JavaScript and PHP</li>
+                        <li>Followed API best practices with detailed documentation, promoting reusability and proper authorization</li>
+                        <li>Collaborated with a team of 4 developers, contributing to a lift in team productivity</li>
+                    </ul>
+                </article>
+            </div>
+            <div class="card education">
+                <h3>Education</h3>
+                <p>B.Tech, Computer Science &amp; Engineering, Raipur Institute of Technology, 2015 — 2019</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-subtitle">05 / contact</span>
+                <h2 class="section-title">Let's build something</h2>
+            </header>
+            <div class="contact-container">
+                <div class="card contact-card">
+                    <p>Reach out about AI projects, collaborations or roles.</p>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:ace.cs99@gmail.com">ace.cs99@gmail.com</a></li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+917974131413">+91 797 413 1413</a></li>
+                        <li><i class="fab fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/917974131413?text=Hi%20Chandra%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+                        <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Raipur, Chhattisgarh, India</li>
+                        <li><i class="fab fa-linkedin" aria-hidden="true"></i><a href="https://linkedin.com/in/chandrashekhar09" target="_blank" rel="noopener">linkedin.com/in/chandrashekhar09</a></li>
+                        <li><i class="fab fa-github" aria-hidden="true"></i><a href="https://github.com/Chandrashekhar9" target="_blank" rel="noopener">github.com/Chandrashekhar9</a></li>
+                    </ul>
+                    <p class="availability">Available for freelance opportunities and full-time positions. Response time: within 24 hours.</p>
+                </div>
+                <form id="contactForm" class="card" data-to="ace.cs99@gmail.com" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or role" required></textarea>
+                    </div>
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                    <button type="submit" class="btn btn-primary">Send message</button>
+                    <p class="form-note">Delivered to my inbox through FormSubmit.</p>
+                    <p class="form-status" role="status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chandra Shekhar Saw. Content: all rights reserved. Code: MIT License.</p>
+    </footer>
+
+    <a class="whatsapp-button" href="https://wa.me/917974131413?text=Hi%20Chandra%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <span>Chat on WhatsApp</span>
+    </a>
+
+    <script src="script.js"></script>
+    <script src="explore.js"></script>
+</body>
+</html>

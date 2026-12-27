@@ -1,3 +1,18 @@
+This repository holds two kinds of material with different terms.
+
+1. Code: the HTML markup, CSS and JavaScript. It is free to reuse under the
+   MIT License below.
+
+2. Personal content: the name "Chandra Shekhar Saw" as an identity, the resume
+   in assets/, and the biography, experience, education, project descriptions
+   and contact details, wherever they appear. All rights reserved. The MIT
+   License does not cover this material.
+
+If you reuse the code, replace the personal content with your own, including the
+email address used by the contact form and the WhatsApp number.
+
+---
+
 MIT License
 
 Copyright (c) 2026 Chandra Shekhar Saw
